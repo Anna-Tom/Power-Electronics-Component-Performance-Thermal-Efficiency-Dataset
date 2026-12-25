@@ -1,7 +1,4 @@
-<h1 align="center">
-  $\color{#0969da}{\textsf{Power Electronics Component Performance Thermal Efficiency Dataset Analysis}}$
-</h1>
-
+# $\color{blue}{\textsf{Power Electronics Component Performance Thermal Efficiency Dataset Analysis}}$
 
 
 ## Project Overview
