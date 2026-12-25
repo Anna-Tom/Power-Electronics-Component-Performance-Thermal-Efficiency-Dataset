@@ -1,4 +1,8 @@
-# $\color{blue}{\textsf{Power Electronics Component Performance Thermal Efficiency Dataset Analysis}}$
+<h1 align="center">
+  $\colorbox{#0969da}{\color{white}\textbf{\textsf{\ Power Electronics Component Performance Thermal Efficiency Dataset Analysis\ }}}$
+</h1>
+
+
 
 ## Project Overview
 This project applies an end-to-end Python data analysis workflow to a synthetic dataset of 2,000 power electronics records across 12 core attributes to examine how electrical load, thermal management, and operating conditions impact efficiency and reliability.
