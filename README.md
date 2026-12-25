@@ -1,4 +1,7 @@
-![Power Electronics Component Performance Thermal Efficiency Dataset Analysis](https://vercel.app)
+<h1 align="center">
+  $\color{#0969da}{\textsf{Power Electronics Component Performance Thermal Efficiency Dataset Analysis}}$
+</h1>
+
 
 
 ## Project Overview
