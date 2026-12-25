@@ -1,6 +1,8 @@
 <h1 align="center">
-  $\colorbox{#0969da}{\color{white}\textbf{\textsf{\ Power Electronics Component Performance Thermal Efficiency Dataset Analysis\ }}}$
+  $\colorbox{#0969da}{\color{white}\textbf{\textsf{\ Power Electronics Component Performance\ }}}$ <br>
+  $\colorbox{#0969da}{\color{white}\textbf{\textsf{\ Thermal Efficiency Dataset Analysis\ }}}$
 </h1>
+
 
 
 
